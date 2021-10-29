@@ -1,6 +1,6 @@
 # Français
 
-> Ce plugin vous permet dexporter en "PDF":http://fr.wikipedia.org/wiki/Pdf la fiche d'un élément de l'inventaire.
+> Ce plugin vous permet d'exporter en "PDF":http://fr.wikipedia.org/wiki/Pdf la fiche d'un élément de l'inventaire.
 >* types d'équipement de GLPI
 >* types d'équipement de certains plugins
 >* données additionnelles de certains plugins
