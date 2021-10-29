@@ -8,7 +8,8 @@
 
 Utilisé par : "appliances":https://forge.indepnet.net/projects/show/appliances, "webapplications":https://forge.indepnet.net/projects/show/webapplications, "installations":https://forge.indepnet.net/projects/show/installations et "resources":https://forge.indepnet.net/projects/show/resources
 
-[[fr_manuel|Manuel utilisateur]]
+[Manuel utilisateur](https://github.com/yllen/pdf/wiki/Manuel-utilisateur)
+
 
 # English
 
@@ -20,7 +21,7 @@ Utilisé par : "appliances":https://forge.indepnet.net/projects/show/appliances,
 
 Used by : "appliances":https://forge.indepnet.net/projects/show/appliances, "webapplications":https://forge.indepnet.net/projects/show/webapplications, "installations":https://forge.indepnet.net/projects/show/installations and "resources":https://forge.indepnet.net/projects/show/resources
 
-[[en_manual|User manual]]
+[User manual](https://github.com/yllen/pdf/wiki/User-manual)
 
 [[en_devdoc|Developer documentation for GLPI version >= 0.83]]
 [[en_devdoc80|Developer documentation for GLPI version <= 0.80]]
