@@ -1,6 +1,6 @@
 # Présentation du plugin pdf 
 
-Cette extension fonctionne à partir de la *version 0.70* de GLPI
+Cette extension fonctionne à partir de la **version 0.70** de GLPI
 
 Elle permet de créer le PDF de nombreux éléments de GLPI (ordinateur, information financières, utilisateur...).
 Tous les éléments ne sont pas actuellement gérés.
