@@ -1,3 +1,5 @@
+![](https://github.com/yllen/pdf/blob/master/pdf.png)
+
 # Français
 
 > Ce plugin vous permet d'exporter en "PDF":http://fr.wikipedia.org/wiki/Pdf la fiche d'un élément de l'inventaire.
