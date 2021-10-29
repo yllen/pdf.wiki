@@ -1,4 +1,4 @@
-# Présentation du plugin pdf 
+## Présentation du plugin pdf 
 
 Cette extension fonctionne à partir de la **version 0.70** de GLPI
 
