@@ -3,7 +3,7 @@
 
 ## Generating PDF for a new type provided by a plugin
 
-To declare a plugin handle PDF export for a type, it must declare in the *plugin_pdf* hook:
+To declare a plugin handle PDF export for a type, it must declare in the **plugin_pdf** hook:
 <pre>
    $PLUGIN_HOOKS['plugin_pdf']['PluginFooBar'] = 'PluginFooBarPDF';
 </pre>
