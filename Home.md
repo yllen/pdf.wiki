@@ -23,5 +23,5 @@ Used by : "appliances":https://forge.indepnet.net/projects/show/appliances, "web
 
 [User manual](https://github.com/yllen/pdf/wiki/User-manual)
 
-[[en_devdoc|Developer documentation for GLPI version >= 0.83]]
-[[en_devdoc80|Developer documentation for GLPI version <= 0.80]]
+[Developer documentation](https://github.com/yllen/pdf/wiki/Developer-documentation)
+
