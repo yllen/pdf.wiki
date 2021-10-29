@@ -11,14 +11,14 @@ Which means, class PluginFooBarPDF will handled PDF export of PluginFooBar objec
 
 The **PluginFooBarPDF** class must extends **PluginPdfCommon** and provides, at least:
 
-* *__construct*, the constructor
+* **__construct**, the constructor
 <pre>
    function __construct(PluginFooBar $obj=NULL) {
       $this->obj = ($obj ? $obj : new PluginFooBar());
    }
 </pre>
 
-* *displayTabContentForPDF*, the export for 1 tab
+* **displayTabContentForPDF**, the export for 1 tab
 <pre>
    static function displayTabContentForPDF(PluginPdfSimplePDF $pdf, CommonGLPI $item, $tab) {
 
@@ -36,17 +36,17 @@ The **PluginFooBarPDF** class must extends **PluginPdfCommon** and provides, at 
 </pre>
 
 _Tips_ : 
-* see others plugins for code sample, mainly *appliances*.
+* see others plugins for code sample, mainly **appliances**.
 * PDF plugin provides function to render lot or common part (ticket, notes, document, history, ...)
 
 
-h2. Add plugin information to GLPI (or other plugin) types
+## Add plugin information to GLPI (or other plugin) types
 
 The PDF plugin export the same tab than defined for display.
 
 Only standard tab are managed (returned by getTabNameForItem() method)
 
-The plugin type must have the *displayTabContentForPDF* method (else tab are not proposed to export)
+The plugin type must have the **displayTabContentForPDF** method (else tab are not proposed to export)
 
 
 <pre>
