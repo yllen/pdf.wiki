@@ -58,3 +58,7 @@ Pour que le symbole de la devise soit ajoutée au coût, il faut définir la dev
 L'affichage tient compte de la langue de l'utilisateur connecté ainsi que de la devise choisie dans Configuration / Impression PDF
 ex : en Français => 10,00 $
      en Anglais  => $10.00
+
+## Ajout de texte personnalisé (depuis la version 3.0.0)
+
+Vous pouvez ajouter un texte qui apparaitra à la fin de l'impression du PDF dans Configuration / Impression PDF
