@@ -58,3 +58,7 @@ For the currency symbol to be added to the cost, it's necessary to define the in
 The display takes into account the language of the logged-on user as well as the currency chosen in Setup / PDF printing
 eg in English => $ 10.00
    in French => $ 10.00
+
+## Add custom text (since version 3.0.0)
+
+You can add a text that will appear at the end of the PDF print in Setup / PDF printing
